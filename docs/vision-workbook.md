@@ -132,17 +132,22 @@ Fixed, outside the sliders: fictional data only; the brief's out-of-scope list.
 | Breadth of Phases 2 and 3 on screen (status, feedback, launchpad, hours, requests) | 2 |
 | Polish (looks, wording, edge cases) | 1 |
 
-### Product Goal
-
-A measurable step towards the vision that tells everyone the current focus. Draft, from outcomes a and d:
+### Product Goal: AGREED by Kevin and Trav, 17 Nov (option B)
 
 "A new volunteer finds and joins their first Weekly Volunteer Meeting from the Hub, and their
-attendance is recorded as they join, with nobody typing it in. Confirmed in the 30 Nov showcase: a
-fictional new volunteer goes from sign-up (agreeing to TJH policies) to joining the meeting, and
-Support's attendance list updates."
+attendance is recorded as they join, with nobody typing it in, and Support can see at a glance who is
+active, away, stepped back or lapsed. Confirmed in a 2-minute Loom: a fictional new volunteer signs up
+(agreeing to TJH policies), joins the meeting, Support's attendance list updates, and Support filters
+volunteers by status."
 
-Alternative, wider (adds outcome e): "...and Support can see at a glance who is active, away, stepped
-back or lapsed." Pick one; the narrower goal keeps the focus on Phase 1.
+Loom outline (about 90 seconds; the Lab accepts a live link or a 1 to 2 minute Loom):
+| Time | What the viewer sees | Proves |
+|---|---|---|
+| 0 to 15s | Fictional new volunteer signs up and must agree to TJH policies | outcome c |
+| 15 to 30s | Hub home: Start Here link, calendar, links to TJH apps | outcomes a, b |
+| 30 to 55s | Clicks Join on the Weekly Volunteer Meeting; Support's attendance list updates by itself | outcome d |
+| 55 to 80s | Support's view, filtered by active, away, stepped back, lapsed | outcome e |
+| 80 to 90s | One learning, one next step | showcase format |
 
 How the demo can show each Step 1 outcome:
 | Outcome | Shown in the demo by |
