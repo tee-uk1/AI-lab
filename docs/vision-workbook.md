@@ -1,5 +1,9 @@
 # TJH Kaizen proof of concept: vision workbook (DRAFT for Kevin and Trav)
 
+> **Being rewritten (17 Nov, 19:45).** Scope changed from a break-only slice to an MVP of the whole hub,
+> built to the [Volunteer Hub brief](volunteer-hub-brief.md). Sections below still show the earlier slice
+> drafts until Step 1 (Jobs to be Done) is agreed.
+
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
 Strike through rather than delete so we can see what changed. Fictional data only.
@@ -7,9 +11,9 @@ Strike through rather than delete so we can see what changed. Fictional data onl
 ## Read me first: what's settled, what isn't
 
 Settled (Kevin, 17 Nov):
-- The Kaizen is Adam Hong's problem (Volunteer Hub proposal, 17 Aug 2026), written as a problem.
+- The Kaizen is the problem in the [Volunteer Hub brief](volunteer-hub-brief.md), written as a problem.
 - Slice: volunteers say for themselves that they are away or stepping back, and that status is visible.
-- Adam knows and is OK with it. TJH branding may be used.
+- The volunteer coordinator knows and is OK with it. TJH branding may be used.
 - This replaces the 21 Oct registration idea (JTBD OKR alignment tool).
 
 Found 17 Nov in Trav's hub ([TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/), signed in as Kevin):
@@ -51,14 +55,14 @@ steps, circle the step that hurts most, write two or three desired outcomes for 
 Who (Ulwick's three customer types):
 | Customer type | Who at TJH | Draft (Claude) |
 |---|---|---|
-| Job executor | A current volunteer | Many are job seeking (Adam, section 5) |
-| Lifecycle support | Volunteer coordinator | Adam's role |
+| Job executor | A current volunteer | |
+| Lifecycle support | Volunteer coordinator | |
 | Buyer / sponsor | TJH board | Decides on adoption |
 
 Core job statement, Draft (Claude): "Fit my volunteering around my job search and the rest of my life."
 Related job for the coordinator: "Know who can pick up work this week."
 
-Job map (Ulwick's eight steps). Pain column is from Adam's section 2; the rest is Draft (Claude):
+Job map (Ulwick's eight steps). Pain column is from the brief's problem section; the rest is Draft (Claude):
 | Step | What the volunteer is doing | Pain we know of |
 |---|---|---|
 | Define | Realise they need time off or to stop | |
@@ -98,7 +102,7 @@ Trade-off sliders (1 most flexible, 5 fixed, no two the same). Draft (Claude):
 | Fictional data only | Not a slider | Fixed: Lab rule and TJH AI Policy |
 | Deadline (22 Nov 23:59) | 5 | Fixed by the Lab |
 | Volunteer sets own status | 4 | Trust; no monitoring |
-| Fit with Trav's hub and Adam's Hub | 3 | So it can be adopted |
+| Fit with Trav's hub and the brief | 3 | So it can be adopted |
 | Scope | 2 | Cut stories before missing the date |
 | Polish | 1 | "Progress beats polish" |
 
@@ -106,13 +110,12 @@ Product Goal. Draft (Claude):
 "Every volunteer can set themselves as active, away or stepping back, and anyone can see that status on
 Who's who, confirmed in the showcase demo when a coordinator answers 'who is away this week?' from one
 screen."
-Link to TJH OKR (Adam, section 4): "100% of volunteer stakeholders can understand the current status of
-who is volunteering and who has lapsed."
+(The earlier OKR link came from the full proposal, which is no longer a source.)
 
 Stakeholders (Power / Interest grid, AgileMania blackboard). Draft (Claude), fill the quadrant together:
 | Stakeholder | Quadrant | What they care about |
 |---|---|---|
-| Adam Hong, Volunteer Coordinator | | |
+| Volunteer coordinator | | |
 | Volunteers | | |
 | Working Group leads | | |
 | TJH board | | |
@@ -222,16 +225,16 @@ throughout. The 1 to 2 minute Loom follows Sam booking a break, then the coordin
 ## 7. Saved for the TJH pitch (after the Lab)
 
 - Press release / Cover Story, dated a few months after TJH adopts it.
-- Impact map from the OKR above: Goal, Actors, Impacts, Deliverables.
+- Impact map: Goal, Actors, Impacts, Deliverables.
 - Buy a Feature or 35 with volunteers; MoSCoW or Kano; watch for HiPPO and squeaky-wheel anti-patterns.
-- Now / Next / Later (Adam's proposal already uses it).
-- Adam's open question: what makes a volunteer "active", and when are they "lapsed"? His to answer.
+- Now / Next / Later (the brief already uses it).
+- Open question for TJH: what makes a volunteer "active", and when are they "lapsed"?
 
 ## Sources
 
 All in this repo under [sources/](../sources/) unless linked.
 
-- Adam Hong, [Volunteer Hub: Project Proposal and Call for Team Members](https://docs.google.com/document/d/1o2nmauQTH-gINwm1_-wF4Q-xYtlwyv2kpu1FhuWTqdk/edit?usp=sharing) (17 Aug 2026)
+- [Volunteer Hub brief](volunteer-hub-brief.md) (Kevin, 17 Nov 2026)
 - Trav's prototype: [TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/) (reviewed 17 Nov: Home, Taking a break, Volunteers)
 - Kevin's [HealthConnect](https://healthconnect-care-flow.lovable.app/) (AgileMania AI-Enabled PO course)
 - Scrum.org Stakeholder Collaboration, Modules 1 to 3: sources/Scrum.org Stakeholder Collaboration/

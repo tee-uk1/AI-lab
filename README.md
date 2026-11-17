@@ -22,12 +22,13 @@ Kevin and Trav's team build for the [Agile Delivery AI Lab](https://agiledeliver
 (submissions close Sun 22 Nov 2026 23:59; showcase Mon 30 Nov 18:00 GMT).
 
 **The problem.** A Kaizen from a TJH retrospective, built as a proof of concept to show TJH. It comes from
-Adam Hong's [Volunteer Hub proposal](https://docs.google.com/document/d/1o2nmauQTH-gINwm1_-wF4Q-xYtlwyv2kpu1FhuWTqdk/edit?usp=sharing):
-we can't easily see who is active, away or has stepped back, and volunteers have no simple way to tell us.
+the [Volunteer Hub brief](docs/volunteer-hub-brief.md): getting started as a volunteer is difficult and
+overwhelming because the information is scattered, and there is limited visibility for everyone else.
 
-**The slice.** Volunteers set their own status (away or stepping back), and others can see it. It builds on
-the [TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/) prototype, which already has break booking and
-a Who's who list. Adam knows and is OK with it; TJH branding may be used. Fictional data only.
+**The build.** An MVP of the Volunteer Hub covering the brief's requirements, reusing the
+[TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/) prototype, which already has a calendar,
+onboarding, hours, break booking and a Who's who list. The volunteer coordinator knows and is OK with it;
+TJH branding may be used. Fictional data only.
 
 **How we're working.** Four steps, each feeding the next:
 
@@ -38,6 +39,7 @@ a Who's who list. Adam knows and is OK with it; TJH branding may be used. Fictio
 
 | Where | What |
 |---|---|
+| [docs/volunteer-hub-brief.md](docs/volunteer-hub-brief.md) | The problem and scope we are building to. |
 | [docs/vision-workbook.md](docs/vision-workbook.md) | The working draft (master copy). "Draft (Claude)" marks a starting point to edit. |
 | [docs/technique-cards.md](docs/technique-cards.md) | One card per technique, with sources. |
 | [sources/](sources/) | Course materials and articles behind the techniques. Private to this repo: paid or copyrighted, not for sharing outside the team. |
