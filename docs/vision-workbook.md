@@ -110,33 +110,27 @@ these together matters more than the words, so each of you write your own pitch 
 Agenda: elevator pitch 15 min (5 alone, 10 merging), trade-off sliders 15, Product Goal 15, stakeholder
 grid 10, Definition of Done (section 0) 5.
 
-### Elevator pitch (Geoffrey Moore template)
+### Elevator pitch (Geoffrey Moore template): AGREED by Kevin and Trav, 17 Nov
 
-For TJH volunteers and the people who run volunteering,
-who find what they need scattered across Slack, ClickUp, Google Sheets and Drive,
-the TJH Volunteer Hub is an app launcher, the front door to volunteering,
-that gets a new volunteer to their first Weekly Volunteer Meeting quickly
-and shows everyone who is active, away or has stepped back.
-Unlike today's "Start Here" page and hand-run agreements, attendance and updates,
-it records attendance as people join, and links out to the tools TJH already uses instead of replacing them.
+For all TJH volunteers,
+who find getting started difficult and overwhelming,
+the TJH Volunteer Hub is one place for the resources and information volunteers need, with links to
+the other apps TJH uses, and handles the few things they don't,
+that gives every volunteer one front door to everything they need.
+Unlike today's Start Here page, the roster Sheet, and agreements and attendance handled by hand,
+it captures attendance as people join a meeting.
 
-Kevin's version:
-
-Trav's version:
-
-Merged:
-
-### Trade-off sliders (Rob Thomsett)
+### Trade-off sliders (Rob Thomsett): AGREED by Kevin and Trav, 17 Nov
 
 Fixed, outside the sliders: fictional data only; the brief's out-of-scope list.
-Rank the rest 1 (most flexible) to 5 (least), no two the same:
-| Dimension | Draft | Why |
-|---|---|---|
-| Deadline (Sun 22 Nov 23:59) | 5 | Set by the Lab |
-| Phase 1 working end to end | 4 | It is what the brief calls the MVP |
-| Fit with the brief and Trav's hub | 3 | So TJH can adopt it |
-| Breadth of Phases 2 and 3 on screen | 2 | Clickable is enough for the demo |
-| Polish | 1 | "Progress beats polish" (Lab build window deck) |
+5 = won't bend, 1 = bends first:
+| Dimension | Position |
+|---|---|
+| Deadline (Sun 22 Nov 23:59) | 5 |
+| Phase 1 working end to end (calendar, join records attendance, emails in an outbox) | 4 |
+| Fit with the brief and Trav's hub, so TJH can adopt it | 3 |
+| Breadth of Phases 2 and 3 on screen (status, feedback, launchpad, hours, requests) | 2 |
+| Polish (looks, wording, edge cases) | 1 |
 
 ### Product Goal
 
