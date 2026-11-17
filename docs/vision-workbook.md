@@ -2,7 +2,8 @@
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
 > to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Step 2 is drafted
-> for Kevin and Trav's session. Sections 3 and 4 still show the earlier slice drafts.
+> for Kevin and Trav's session; all Step 1 questions answered (17 Nov, 20:26). Sections 3 and 4 still show
+> the earlier slice drafts.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
@@ -31,11 +32,12 @@ Answered (Kevin, 17 Nov, 20:20):
 - Status (active, away, stepped back, lapsed) is set by the volunteer for themselves, or by Support, or
   becomes "lapsed" automatically after 21 days with no Hub login.
 
-Still open:
-- Is Support the same person as the volunteer coordinator?
-- After how many missed Weekly Volunteer Meetings does the friendly reminder go?
-- Does a volunteer see a message when the 21-day rule marks them lapsed? (Draft (Claude): yes, the
-  same friendly "you're always welcome" tone.)
+- Support and the volunteer coordinator are the same person (Kevin, 17 Nov, 20:26).
+- The friendly reminder goes after 1 missed Weekly Volunteer Meeting.
+- When the 21-day rule marks someone lapsed, they get a message in the same "always welcome" tone.
+- ClickUp: the Hub simply gives the volunteer the link to
+  [START HERE: Key Documents](https://doc.clickup.com/9017905915/d/h/8cr4mqv-4177/3d5d46eccac94b0).
+  No ClickUp integration in the build.
 
 Out of scope for the Lab build (from the brief, plus Lab rules): replacing ClickUp or any existing tool;
 a general-purpose platform; anything that adds process without removing more; sending real email;
@@ -161,8 +163,7 @@ How the demo can show each Step 1 outcome:
 
 | Stakeholder | Draft quadrant | What they care about |
 |---|---|---|
-| Support (person and Slack channel) | Manage closely | Fewer manual chases; clear notifications |
-| Volunteer coordinator | Manage closely | Who's active; attendance without admin |
+| Support: the volunteer coordinator, plus a Slack channel | Manage closely | Who's active; attendance without admin; fewer manual chases |
 | TJH board | Keep satisfied | Adoption, cost to maintain, policy fit |
 | Working Group leads | Keep informed | Who can help; group requests |
 | Volunteers | Keep informed | Getting started fast; being welcomed back |
