@@ -1,8 +1,8 @@
 # TJH Kaizen proof of concept: vision workbook (DRAFT for Kevin and Trav)
 
-> **Being rewritten (17 Nov, 19:45).** Scope changed from a break-only slice to an MVP of the whole hub,
-> built to the [Volunteer Hub brief](volunteer-hub-brief.md). Sections below still show the earlier slice
-> drafts until Step 1 (Jobs to be Done) is agreed.
+> **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
+> to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Sections 2 to 4
+> still show the earlier slice drafts and will be redone step by step.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
@@ -11,26 +11,29 @@ Strike through rather than delete so we can see what changed. Fictional data onl
 ## Read me first: what's settled, what isn't
 
 Settled (Kevin, 17 Nov):
-- The Kaizen is the problem in the [Volunteer Hub brief](volunteer-hub-brief.md), written as a problem.
-- Slice: volunteers say for themselves that they are away or stepping back, and that status is visible.
+- We are building an MVP of the whole Volunteer Hub, to the [brief](volunteer-hub-brief.md), reusing
+  Trav's [TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/) freely.
 - The volunteer coordinator knows and is OK with it. TJH branding may be used.
 - This replaces the 21 Oct registration idea (JTBD OKR alignment tool).
+- What "MVP" means for the Lab: Phase 1 works end to end (calendar; joining a meeting records
+  attendance; emails shown as previews in an outbox, nothing really sent). Phases 2 and 3 are clickable
+  screens with fictional data, with the Sheets, Drive, Slack and testimonial-tool integrations simulated
+  on screen. The brief's out-of-scope list becomes the build constraints.
 
-Found 17 Nov in Trav's hub ([TJH Volunteer Hub](https://tjh-volunteer-hub.pages.dev/), signed in as Kevin):
-- Already built: Home ("everything that needs you, in one list"), Calendar, Onboarding (9 steps),
-  My hours, Taking a break, Volunteers ("Who's who"), Groups, Resources, Who to ask.
-- "Taking a break": From / Back on dates, "up to 3 months, starting within the next 6 months";
-  "Everyone can see the dates, and admins get an email". No "stepping back" option.
-- "Who's who": name, working group, time zone and an online / offline dot. No away or stepped-back status.
-- It shows real names (including Kevin's and Trav's) next to fake ones. The banner says "Demo only:
-  please use made-up details".
-- So our slice extends what Trav has built, rather than starting from nothing.
+Trav's hub, reviewed 17 Nov (signed in as Kevin): Home, Calendar (own time zone), Onboarding (9 steps,
+agreement is step 1), My hours, Taking a break (dates, up to 3 months, admins emailed), Who's who
+(online dot only), Groups, Resources, Who to ask; quick links to Slack, ClickUp, Stellafai; request and
+feedback forms marked "Soon". It shows some real names: the demo needs a fictional-only account.
 
-Open (round 3, in the chat reply): Kaizen card wording; whether "lapsed" is in scope; build in Trav's
-hub or a fresh Lovable app; fictional-only demo account; on-screen notice instead of email.
+Open (to settle in later steps):
+- "Notify Support": who or what is Support (a person, a Slack channel, an inbox)?
+- "Misses meetings": which meetings is a volunteer expected at, and after how many misses does the
+  reminder go?
+- What makes a volunteer "active", and when are they "lapsed"? (A question for TJH.)
 
-Out of scope for the Lab build: integrations with ClickUp, Slack, Google Sheets or Drive; sending real
-email; inferring anyone's status from their activity; anything needing TJH sign-off.
+Out of scope for the Lab build (from the brief, plus Lab rules): replacing ClickUp or any existing tool;
+a general-purpose platform; anything that adds process without removing more; sending real email;
+real volunteer data; inferring anyone's status from their activity.
 
 ## 0. How we work (first pairing session, 15 minutes)
 
@@ -47,41 +50,48 @@ without it, undone work):
 - Works on a phone screen.
 -
 
-## 1. Jobs to be Done: pick the problem (evening 1, 45 minutes)
-
-How: fill the customer table, agree one job statement (verb + object + context), walk the eight job
-steps, circle the step that hurts most, write two or three desired outcomes for it.
+## 1. Jobs to be Done: pick the problem (AGREED 17 Nov)
 
 Who (Ulwick's three customer types):
-| Customer type | Who at TJH | Draft (Claude) |
+| Customer type | Who at TJH |
+|---|---|
+| Job executor | The volunteer, from first interest to stepping back |
+| Lifecycle support | The people who run volunteering: the volunteer coordinator and Working Group leads |
+| Buyer | The TJH board, which decides on adoption (Kevin sits on it: say so in the pitch) |
+
+Job statements:
+- Volunteer: "Get started and keep contributing as a TJH volunteer."
+- People running volunteering: "See who is volunteering, and what they need, without chasing."
+
+Job map against the brief (P1 to P3 = brief phase) and Trav's hub:
+| Job step | Brief requirement | In Trav's hub? |
 |---|---|---|
-| Job executor | A current volunteer | |
-| Lifecycle support | Volunteer coordinator | |
-| Buyer / sponsor | TJH board | Decides on adoption |
+| Define | Role descriptions, map of how TJH works (P2) | Partly: "How we work" onboarding step |
+| Locate | Calendar (P1); launchpad links (P2) | Yes: calendar; Slack, ClickUp, Stellafai links |
+| Prepare | Login with agreements built into signup (P2); self-service onboarding into Slack, ClickUp (P3) | Partly: agreement is onboarding step 1, tools step 3 |
+| Confirm | Skills matching (P3) | Partly: "Share your skills" step |
+| Execute | Meeting entry point that captures attendance (P1); task pickup, time tracking (P3) | Partly: join link (no attendance seen); My hours yes; no task pickup |
+| Monitor | Email updates (P1); active vs lapsed visibility (P2); group requests Now / Next / Later (P3) | Partly: online dot; request form "Soon" |
+| Modify | "I'm away" (P2) | Yes: Taking a break |
+| Conclude | "I'm stepping back" (P2); feedback, testimonials (P2, P3) | No: feedback form "Soon" |
 
-Core job statement, Draft (Claude): "Fit my volunteering around my job search and the rest of my life."
-Related job for the coordinator: "Know who can pick up work this week."
+Desired outcomes (Ulwick: direction + unit of measure + object of control + contextual clarifier).
+All five kept (Kevin, 17 Nov). Hypotheses: not yet tested with volunteers.
+- a. Minimise the time it takes a new volunteer to find and join their first meeting. (Locate, Execute)
+- b. Minimise the number of tools a new volunteer has to search to find what they need. (Locate)
+- c. Minimise the likelihood that a volunteer starts without agreeing to TJH policies. (Prepare)
+- d. Minimise the effort it takes to record who attended a meeting. (Execute)
+- e. Minimise the time it takes to see who is active, away or has stepped back. (Monitor)
 
-Job map (Ulwick's eight steps). Pain column is from the brief's problem section; the rest is Draft (Claude):
-| Step | What the volunteer is doing | Pain we know of |
-|---|---|---|
-| Define | Realise they need time off or to stop | |
-| Locate | Find where to tell TJH | Info scattered across Slack, ClickUp, Sheets |
-| Prepare | Pick dates, decide break or stop | |
-| Confirm | Check who needs to know | |
-| Execute | Tell TJH | "No simple way to tell us they're taking time off or moving on" |
-| Monitor | Know it registered | Roster in a Google Sheet, updated by hand |
-| Modify | Extend, or come back early | |
-| Conclude | Return, or step back cleanly | "Cannot readily surface who is active, lapsed, stepped away" |
-
-Pick: Execute and Monitor (Draft (Claude)): Trav's break booking covers part of Execute; nothing covers
-stepping back or seeing status.
-
-Desired outcomes (Ulwick: direction of improvement + unit of measure + object of control + contextual
-clarifier). Draft (Claude), untested with volunteers:
-- Minimise the time it takes to tell TJH I'm away or stepping back.
-- Minimise the likelihood that my working group plans work for me while I'm away.
-- (Coordinator) Minimise the time it takes to see who is available this week.
+What happens today, and what we want (Kevin, 17 Nov). Today there is no set process. Wanted:
+- Joins: invited to visit [START HERE: Key Documents](https://doc.clickup.com/9017905915/d/h/8cr4mqv-4177/3d5d46eccac94b0)
+  in ClickUp, and to introduce themselves at the next Weekly Volunteer Meeting. (That page lists 17
+  documents, including Volunteer Onboarding Process, Volunteer list, Working Groups, OKRs, KPIs, the
+  Kanban board, Definitions of Ready and Done, the retro board, Volunteer Hub & Notes, Weekly Wednesday
+  Volunteer Meeting Agenda & Notes, Meetups, List of Tools & Vendors and Glossary.)
+- Misses meetings: a friendly notification and an encouraging reminder to come next time.
+- Takes a break or stops: Support is notified. The volunteer is thanked for their efforts, wished luck,
+  and told they are always welcome back, to volunteer again or simply to ask TJH for help and support.
 
 ## 2. Scrum.org Module 2: agree it (evening 2, one 60-minute session)
 
