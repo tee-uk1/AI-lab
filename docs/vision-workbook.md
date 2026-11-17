@@ -158,7 +158,12 @@ How the demo can show each Step 1 outcome:
 | d. Effort to record attendance | Attendance list fills itself; zero typing |
 | e. Time to see who is active, away, lapsed | One screen, filterable by status |
 
-### Stakeholders (Power / Interest grid)
+### Stakeholders (Power / Interest grid): AGREED by Kevin and Trav, 17 Nov
+
+Grid below confirmed as drafted: Working Group leads have no more power than "keep informed"; no one is
+missing. For the Lab, Kevin and Trav play the Support role themselves (reviewing the build and in the
+demo); the real coordinator already knows about the build and is OK with it.
+
 
 | Stakeholder | Draft quadrant | What they care about |
 |---|---|---|
