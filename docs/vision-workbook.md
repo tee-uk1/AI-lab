@@ -2,8 +2,8 @@
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
 > to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Step 2 is drafted
-> for Kevin and Trav's session; all Step 1 questions answered (17 Nov, 20:26). Sections 3 and 4 still show
-> the earlier slice drafts.
+> and Step 2 are AGREED (Kevin and Trav, 17 Nov, 20:52). Sections 3 and 4 still show the earlier slice
+> drafts and are next.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
@@ -52,12 +52,14 @@ together, then check it against the Scrum values.
 - Who decides what when we disagree (Draft (Claude): Kevin as PO on what, Trav on how):
 - Where things live (repo or Drive):
 
-Definition of Done for anything we show (AgileMania "make developers effective": PBI + DoD = increment;
-without it, undone work):
-- Every scenario in section 4 passes when we click through it.
-- Fictional data only, and the page says so.
-- Works on a phone screen.
--
+Definition of Done: AGREED by Kevin and Trav, 17 Nov. Anything shown in the Loom meets all six.
+1. Every scenario in Step 4 passes when we click through it.
+2. Fictional data only, and the page says so (keep the "Demo only: please use made-up details." banner).
+3. No real email is sent: emails appear as previews in an outbox.
+4. Works on a phone screen.
+5. The Loom flow runs end to end without anything faked by hand: sign up, agree, join, attendance
+   updates, filter by status.
+6. The prompts used to build it are saved in the repo.
 
 ## 1. Jobs to be Done: pick the problem (AGREED 17 Nov)
 
@@ -102,7 +104,7 @@ What happens today, and what we want (Kevin, 17 Nov). Today there is no set proc
 - Takes a break or stops: Support is notified. The volunteer is thanked for their efforts, wished luck,
   and told they are always welcome back, to volunteer again or simply to ask TJH for help and support.
 
-## 2. Scrum.org Module 2: agree it (DRAFT for Kevin and Trav's 60-minute session)
+## 2. Scrum.org Module 2: agree it (AGREED by Kevin and Trav, 17 Nov)
 
 Everything below is Draft (Claude), built only from the brief and Step 1. The course's point: writing
 these together matters more than the words, so each of you write your own pitch first, then merge.
