@@ -40,6 +40,7 @@ TJH branding may be used. Fictional data only.
 | Where | What |
 |---|---|
 | [docs/volunteer-hub-brief.md](docs/volunteer-hub-brief.md) | The problem and scope we are building to. |
+| [docs/brand-guide.md](docs/brand-guide.md) | Official TJH logos, colours (with contrast checks) and fonts. Files in [assets/brand/](assets/brand/). |
 | [docs/vision-workbook.md](docs/vision-workbook.md) | The working draft (master copy). "Draft (Claude)" marks a starting point to edit. |
 | [docs/technique-cards.md](docs/technique-cards.md) | One card per technique, with sources. |
 | [sources/](sources/) | Course materials and articles behind the techniques. Private to this repo: paid or copyrighted, not for sharing outside the team. |

@@ -260,7 +260,8 @@ Hand-over prompt for the build tool. Draft (Claude), to finish together:
 - Context: what TJH is, who uses the hub, link to the current hub (if extending it).
 - Personas: volunteer, coordinator (fictional names, demo banner kept).
 - Acceptance criteria: the reviewed .feature file, pasted in full.
-- Constraints: the story constraints above; TJH branding allowed (Kevin, 17 Nov); no real email.
+- Constraints: the story constraints above; no real email; use the official TJH logos, colours and fonts
+  in [brand-guide.md](brand-guide.md) (Kevin, 17 Nov).
 - Done: section 0's Definition of Done.
 - Ask it to list its assumptions before it builds.
 
