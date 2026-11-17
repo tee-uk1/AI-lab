@@ -1,8 +1,8 @@
 # TJH Kaizen proof of concept: vision workbook (DRAFT for Kevin and Trav)
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
-> to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Step 2 is drafted
-> and Step 2 are AGREED (Kevin and Trav, 17 Nov, 20:52). Sections 3 and 4 still show the earlier slice
+> to the [Volunteer Hub brief](volunteer-hub-brief.md). Steps 1 and 2 are AGREED
+> (Kevin and Trav, 17 Nov, 20:52). Sections 3 and 4 still show the earlier slice
 > drafts and are next.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
