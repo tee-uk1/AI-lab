@@ -1,8 +1,8 @@
 # TJH Kaizen proof of concept: vision workbook (DRAFT for Kevin and Trav)
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
-> to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Sections 2 to 4
-> still show the earlier slice drafts and will be redone step by step.
+> to the [Volunteer Hub brief](volunteer-hub-brief.md). Step 1 is agreed (17 Nov, 20:10). Step 2 is drafted
+> for Kevin and Trav's session. Sections 3 and 4 still show the earlier slice drafts.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
@@ -25,15 +25,22 @@ agreement is step 1), My hours, Taking a break (dates, up to 3 months, admins em
 (online dot only), Groups, Resources, Who to ask; quick links to Slack, ClickUp, Stellafai; request and
 feedback forms marked "Soon". It shows some real names: the demo needs a fictional-only account.
 
-Open (to settle in later steps):
-- "Notify Support": who or what is Support (a person, a Slack channel, an inbox)?
-- "Misses meetings": which meetings is a volunteer expected at, and after how many misses does the
-  reminder go?
-- What makes a volunteer "active", and when are they "lapsed"? (A question for TJH.)
+Answered (Kevin, 17 Nov, 20:20):
+- Support is a person and a Slack channel.
+- "Misses meetings" means the Weekly Volunteer Meeting, which is for all volunteers.
+- Status (active, away, stepped back, lapsed) is set by the volunteer for themselves, or by Support, or
+  becomes "lapsed" automatically after 21 days with no Hub login.
+
+Still open:
+- Is Support the same person as the volunteer coordinator?
+- After how many missed Weekly Volunteer Meetings does the friendly reminder go?
+- Does a volunteer see a message when the 21-day rule marks them lapsed? (Draft (Claude): yes, the
+  same friendly "you're always welcome" tone.)
 
 Out of scope for the Lab build (from the brief, plus Lab rules): replacing ClickUp or any existing tool;
 a general-purpose platform; anything that adds process without removing more; sending real email;
-real volunteer data; inferring anyone's status from their activity.
+real volunteer data; any AI judgement of individual volunteers (status changes only by the volunteer, by
+Support, or by the 21-day no-login rule).
 
 ## 0. How we work (first pairing session, 15 minutes)
 
@@ -93,42 +100,72 @@ What happens today, and what we want (Kevin, 17 Nov). Today there is no set proc
 - Takes a break or stops: Support is notified. The volunteer is thanked for their efforts, wished luck,
   and told they are always welcome back, to volunteer again or simply to ask TJH for help and support.
 
-## 2. Scrum.org Module 2: agree it (evening 2, one 60-minute session)
+## 2. Scrum.org Module 2: agree it (DRAFT for Kevin and Trav's 60-minute session)
 
-Agenda, Draft (Claude): elevator pitch 15 min (each alone, then merge), trade-off sliders 15, Product
-Goal 15, stakeholder grid 10, Definition of Done 5.
+Everything below is Draft (Claude), built only from the brief and Step 1. The course's point: writing
+these together matters more than the words, so each of you write your own pitch first, then merge.
 
-Elevator pitch (Geoffrey Moore template). Draft (Claude):
-For TJH volunteers and the coordinators who plan around them,
-who need a simple way to say "I'm away" or "I'm stepping back",
-Hub status is a self-service status in the Volunteer Hub
-that keeps everyone's availability visible without chasing.
-Unlike a Slack message or a hand-edited Google Sheet,
-it is set by the volunteer in a few clicks and shows on Who's who straight away.
+Agenda: elevator pitch 15 min (5 alone, 10 merging), trade-off sliders 15, Product Goal 15, stakeholder
+grid 10, Definition of Done (section 0) 5.
 
-Trade-off sliders (1 most flexible, 5 fixed, no two the same). Draft (Claude):
-| Dimension | Position | Why |
+### Elevator pitch (Geoffrey Moore template)
+
+For TJH volunteers and the people who run volunteering,
+who find what they need scattered across Slack, ClickUp, Google Sheets and Drive,
+the TJH Volunteer Hub is an app launcher, the front door to volunteering,
+that gets a new volunteer to their first Weekly Volunteer Meeting quickly
+and shows everyone who is active, away or has stepped back.
+Unlike today's "Start Here" page and hand-run agreements, attendance and updates,
+it records attendance as people join, and links out to the tools TJH already uses instead of replacing them.
+
+Kevin's version:
+
+Trav's version:
+
+Merged:
+
+### Trade-off sliders (Rob Thomsett)
+
+Fixed, outside the sliders: fictional data only; the brief's out-of-scope list.
+Rank the rest 1 (most flexible) to 5 (least), no two the same:
+| Dimension | Draft | Why |
 |---|---|---|
-| Fictional data only | Not a slider | Fixed: Lab rule and TJH AI Policy |
-| Deadline (22 Nov 23:59) | 5 | Fixed by the Lab |
-| Volunteer sets own status | 4 | Trust; no monitoring |
-| Fit with Trav's hub and the brief | 3 | So it can be adopted |
-| Scope | 2 | Cut stories before missing the date |
-| Polish | 1 | "Progress beats polish" |
+| Deadline (Sun 22 Nov 23:59) | 5 | Set by the Lab |
+| Phase 1 working end to end | 4 | It is what the brief calls the MVP |
+| Fit with the brief and Trav's hub | 3 | So TJH can adopt it |
+| Breadth of Phases 2 and 3 on screen | 2 | Clickable is enough for the demo |
+| Polish | 1 | "Progress beats polish" (Lab build window deck) |
 
-Product Goal. Draft (Claude):
-"Every volunteer can set themselves as active, away or stepping back, and anyone can see that status on
-Who's who, confirmed in the showcase demo when a coordinator answers 'who is away this week?' from one
-screen."
-(The earlier OKR link came from the full proposal, which is no longer a source.)
+### Product Goal
 
-Stakeholders (Power / Interest grid, AgileMania blackboard). Draft (Claude), fill the quadrant together:
-| Stakeholder | Quadrant | What they care about |
+A measurable step towards the vision that tells everyone the current focus. Draft, from outcomes a and d:
+
+"A new volunteer finds and joins their first Weekly Volunteer Meeting from the Hub, and their
+attendance is recorded as they join, with nobody typing it in. Confirmed in the 30 Nov showcase: a
+fictional new volunteer goes from sign-up (agreeing to TJH policies) to joining the meeting, and
+Support's attendance list updates."
+
+Alternative, wider (adds outcome e): "...and Support can see at a glance who is active, away, stepped
+back or lapsed." Pick one; the narrower goal keeps the focus on Phase 1.
+
+How the demo can show each Step 1 outcome:
+| Outcome | Shown in the demo by |
+|---|---|
+| a. Time to find and join first meeting | Clicks from sign-up to "Join the meeting" |
+| b. Tools a new volunteer must search | Everything reachable from the Hub's launchpad |
+| c. Starting without agreeing to policies | Can't finish sign-up without agreeing |
+| d. Effort to record attendance | Attendance list fills itself; zero typing |
+| e. Time to see who is active, away, lapsed | One screen, filterable by status |
+
+### Stakeholders (Power / Interest grid)
+
+| Stakeholder | Draft quadrant | What they care about |
 |---|---|---|
-| Volunteer coordinator | | |
-| Volunteers | | |
-| Working Group leads | | |
-| TJH board | | |
+| Support (person and Slack channel) | Manage closely | Fewer manual chases; clear notifications |
+| Volunteer coordinator | Manage closely | Who's active; attendance without admin |
+| TJH board | Keep satisfied | Adoption, cost to maintain, policy fit |
+| Working Group leads | Keep informed | Who can help; group requests |
+| Volunteers | Keep informed | Getting started fast; being welcomed back |
 
 ## 3. Objective Stories: shape it (evening 2 or 3, 30 minutes)
 
