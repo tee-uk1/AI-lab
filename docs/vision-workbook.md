@@ -5,6 +5,19 @@
 > (Kevin and Trav, 17 Nov, 20:52). Section 3 redrafted 19 Nov (Kevin agreed; Trav reviewed with four changes, awaiting Kevin).
 > Section 4 still shows the earlier slice drafts and is next.
 
+> **Handover for Kevin (Trav, 19 Nov evening).**
+> - **Step 3 review:** Trav made four decisions, listed under "Decisions from Trav's review" in section 3.
+>   Kevin, please agree or push back.
+> - **Lovable so far:** after prompt 1, light and dark mode was added in Lovable (not recorded as a
+>   prompt file). [Lovable prompt 2](../prompts/2026-11-19-lovable-prompt-2.md) was then sent on 19 Nov,
+>   before Kevin agreed the Step 3 changes. That's fine for a prototype; anything Kevin disagrees with can
+>   go in prompt 3.
+> - **Assumptions in prompt 2 (not yet agreed by either of us):** opening the Hub as a persona counts as a
+>   login; agenda and reminder emails go to Active volunteers only; Priya's persona is in Asia/Kolkata;
+>   the Support list shows each volunteer's last login date.
+> - **Next (20 Nov):** Trav checks Lovable's build against the "Check these work" list at the end of
+>   prompt 2 and Lovable's own assumptions list, and records the result here. Then section 4 (AI-BDD).
+
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
 Strike through rather than delete so we can see what changed. Fictional data only.
