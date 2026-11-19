@@ -2,7 +2,7 @@
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
 > to the [Volunteer Hub brief](volunteer-hub-brief.md). Steps 1 and 2 are AGREED
-> (Kevin and Trav, 17 Nov, 20:52). Section 3 redrafted 19 Nov (Kevin agreed, awaiting Trav).
+> (Kevin and Trav, 17 Nov, 20:52). Section 3 redrafted 19 Nov (Kevin agreed; Trav reviewed with four changes, awaiting Kevin).
 > Section 4 still shows the earlier slice drafts and is next.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
@@ -174,7 +174,7 @@ demo); the real coordinator already knows about the build and is OK with it.
 | Working Group leads | Keep informed | Who can help; group requests |
 | Volunteers | Keep informed | Getting started fast; being welcomed back |
 
-## 3. Objective Stories: shape it (DRAFT 19 Nov, Kevin agreed; awaiting Trav)
+## 3. Objective Stories: shape it (DRAFT 19 Nov, Kevin agreed; Trav reviewed, changes awaiting Kevin)
 
 Template (Shalloway): For <stakeholder> in <situation>, the objective is to <achieve end> through
 <capability or action>. This enables <subsequent outcome>. We will know it is successful when <success
@@ -195,6 +195,13 @@ Decisions behind these stories (Kevin, 19 Nov):
 - Stepping back: reason optional, seen only by Support.
 - Lovable prompt 1 sends the reminder to anyone who misses; fix that in prompt 2, leave prompt 1 as is.
 
+Decisions from Trav's review (Trav, 19 Nov; awaiting Kevin):
+- The 21-day no-login clock pauses while a volunteer is Away; it starts again from their return date.
+- A Lapsed volunteer becomes Active again automatically when they next log in to the Hub.
+- Agreed with Kevin: Lapsed means 21 days with no Hub login (not missed meetings, which the reminder covers).
+- Success criteria tightened: Story E sends an agenda and a reminder 24 hours before each Weekly
+  Volunteer Meeting; Story B checks the meeting time for a volunteer in another time zone.
+
 Story A. Sign up and agree, Draft (Claude):
 For a new volunteer who has just decided to join TJH, the objective is to start volunteering having
 agreed to TJH policies, through a sign-up that can't be finished without that agreement. This enables
@@ -209,8 +216,9 @@ For a new volunteer who has just signed up and doesn't know where anything lives
 find what they need and their first Weekly Volunteer Meeting without searching other tools, through one
 home with the Start Here link, the calendar and links to TJH's other apps. This enables them to join and
 introduce themselves (Story C). We will know it is successful when they reach Join on the next Weekly
-Volunteer Meeting within 3 clicks of finishing sign-up, the Start Here link opens the ClickUp page, and
-every launchpad tool is reachable from the Hub. It must respect: the Hub links out and never copies or
+Volunteer Meeting within 3 clicks of finishing sign-up, the Start Here link opens the ClickUp page,
+every launchpad tool is reachable from the Hub, and a fictional volunteer in another time zone sees the
+meeting at their own local time. It must respect: the Hub links out and never copies or
 replaces ClickUp, Slack, Drive or the roster Sheet; no ClickUp integration; meeting times in the
 volunteer's own time zone.
 Traces to: outcomes a, b; Loom 15 to 30s; Kevin's 17 Nov answers on ClickUp; Trav's hub (time zone).
@@ -231,8 +239,9 @@ a glance, through a volunteer list that volunteers keep current themselves ("I'm
 back"), that Support can change, and that the 21-day rule updates. This enables the right message to go
 to the right person (Story E). We will know it is successful when filtering by each status shows exactly
 the fictional volunteers with that status; a volunteer who books a break shows as Away from its first day
-and Active again on the return date; and moving the demo date past 21 days with no login shows them as
-Lapsed. It must respect: status changes only by the volunteer, by Support or by the 21-day rule, with no
+and Active again on the return date, and doesn't lapse while Away (the 21-day clock starts again from
+the return date); moving the demo date past 21 days with no login shows them as Lapsed; and a Lapsed
+volunteer who logs in shows as Active again. It must respect: status changes only by the volunteer, by Support or by the 21-day rule, with no
 other judgement of individuals; breaks up to 3 months, starting within the next 6 months; the stepping
 back reason is optional and seen only by Support; it doesn't replace the roster Sheet (integration
 simulated on screen).
@@ -243,7 +252,7 @@ For volunteers at the moments the brief names (joining, meetings, missing one, a
 lapsing), the objective is to hear something friendly and useful without anyone writing it by hand,
 through emails the Hub sends. This enables volunteers to come back and Support to stop chasing. We will
 know it is successful when each trigger puts one preview (to, subject, body, date) in the Outbox: a
-welcome after sign-up; agendas and reminders for meetings; one encouraging reminder to an Active
+welcome after sign-up; an agenda and a reminder 24 hours before each Weekly Volunteer Meeting; one encouraging reminder to an Active
 volunteer who didn't click Join on that week's Weekly Volunteer Meeting, and none to anyone Away,
 Stepped back or Lapsed; a notice to Support plus a thank-you and "always welcome back" message when
 someone takes a break or steps back; an "always welcome" message when someone lapses. It must respect:
