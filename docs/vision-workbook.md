@@ -2,8 +2,8 @@
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
 > to the [Volunteer Hub brief](volunteer-hub-brief.md). Steps 1 and 2 are AGREED
-> (Kevin and Trav, 17 Nov, 20:52). Sections 3 and 4 still show the earlier slice
-> drafts and are next.
+> (Kevin and Trav, 17 Nov, 20:52). Section 3 redrafted 19 Nov (Kevin agreed, awaiting Trav).
+> Section 4 still shows the earlier slice drafts and is next.
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
@@ -174,31 +174,103 @@ demo); the real coordinator already knows about the build and is OK with it.
 | Working Group leads | Keep informed | Who can help; group requests |
 | Volunteers | Keep informed | Getting started fast; being welcomed back |
 
-## 3. Objective Stories: shape it (evening 2 or 3, 30 minutes)
+## 3. Objective Stories: shape it (DRAFT 19 Nov, Kevin agreed; awaiting Trav)
 
 Template (Shalloway): For <stakeholder> in <situation>, the objective is to <achieve end> through
 <capability or action>. This enables <subsequent outcome>. We will know it is successful when <success
 criteria>. It must respect <constraints and unacceptable outcomes>.
 
-Story 1, Draft (Claude):
-For a volunteer who needs time off, the objective is to let TJH know I'm away through booking a break
-in the hub. This enables my working group to plan without me. We will know it is successful when Who's
-who shows me as away from the first day of the break and active again on my return date. It must respect:
-breaks of up to 3 months starting within the next 6 months (Trav's existing rule); only I can set my own
-status; fictional data in the demo.
+Shalloway's two pointers used here: describe the capability at the least implementation-specific level
+we know, and chain the stories so each one's "This enables" is the means for the next (A to B to C,
+then D and E).
 
-Story 2, Draft (Claude):
-For a volunteer who wants to stop volunteering, the objective is to step back cleanly through a
-"stepping back" option with an optional reason. This enables the coordinator to update the roster and
-thank them. We will know it is successful when Who's who shows "Stepped back" and the coordinator sees a
-notice. It must respect: the reason is optional and seen only by coordinators; no guilt-trip wording;
-on-screen notice only in the demo, no real email.
+Decisions behind these stories (Kevin, 19 Nov):
+- Five stories, one per Loom step. Phases 2 and 3 breadth screens get no stories (slider at 2).
+- Stakeholders in stories: volunteers and Support only.
+- "Attended" means clicked Join in the Hub. The demo does not check whether they stayed.
+- The missed-meeting reminder goes only to Active volunteers.
+- A new volunteer starts as Active. Outcome a target: Join within 3 clicks of finishing sign-up.
+- Breaks: up to 3 months, starting within the next 6 months (Trav's rule); back to Active
+  automatically on the return date.
+- Stepping back: reason optional, seen only by Support.
+- Lovable prompt 1 sends the reminder to anyone who misses; fix that in prompt 2, leave prompt 1 as is.
 
-Story 3, Draft (Claude):
-For the volunteer coordinator planning the week, the objective is to see who is available through a
-status filter on Who's who. This enables work to go to people who are around. We will know it is
-successful when filtering by "Away" shows exactly the volunteers with a break covering today. It must
-respect: it does not replace the Google Sheet roster or ClickUp; no status is inferred from activity.
+Story A. Sign up and agree, Draft (Claude):
+For a new volunteer who has just decided to join TJH, the objective is to start volunteering having
+agreed to TJH policies, through a sign-up that can't be finished without that agreement. This enables
+them to reach the Hub and their first meeting (Story B). We will know it is successful when a fictional
+volunteer can't finish sign-up without ticking the agreement, and once they do they land on the Hub
+home, appear in Support's volunteer list as Active, and a welcome email appears in the Outbox. It must
+respect: fictional data only; placeholder policy text, not TJH's real policies; no real login or email.
+Traces to: outcome c; Loom 0 to 15s; DoD 2, 3; Lovable prompt 1 items 1 and 6.
+
+Story B. Find and join the first meeting, Draft (Claude):
+For a new volunteer who has just signed up and doesn't know where anything lives, the objective is to
+find what they need and their first Weekly Volunteer Meeting without searching other tools, through one
+home with the Start Here link, the calendar and links to TJH's other apps. This enables them to join and
+introduce themselves (Story C). We will know it is successful when they reach Join on the next Weekly
+Volunteer Meeting within 3 clicks of finishing sign-up, the Start Here link opens the ClickUp page, and
+every launchpad tool is reachable from the Hub. It must respect: the Hub links out and never copies or
+replaces ClickUp, Slack, Drive or the roster Sheet; no ClickUp integration; meeting times in the
+volunteer's own time zone.
+Traces to: outcomes a, b; Loom 15 to 30s; Kevin's 17 Nov answers on ClickUp; Trav's hub (time zone).
+
+Story C. Attendance as a side effect of joining, Draft (Claude):
+For Support after a Weekly Volunteer Meeting, the objective is to know who attended without anyone typing
+it in, through the Hub's Join button recording attendance as each person joins. This enables the
+missed-meeting reminder (Story E) and helps show who is active (Story D). We will know it is successful
+when a fictional volunteer clicks Join, the meeting link opens, and Support's attendance list for that
+meeting shows them, with no typing. It must respect: "attended" means clicked Join in the Hub, so the
+demo doesn't check whether they stayed and anyone joining another way isn't counted; placeholder
+meeting link.
+Traces to: outcome d; Loom 30 to 55s; DoD 5; brief Phase 1.
+
+Story D. See who's active, away, stepped back or lapsed, Draft (Claude):
+For Support deciding who to involve and who to welcome back, the objective is to see everyone's status at
+a glance, through a volunteer list that volunteers keep current themselves ("I'm away", "I'm stepping
+back"), that Support can change, and that the 21-day rule updates. This enables the right message to go
+to the right person (Story E). We will know it is successful when filtering by each status shows exactly
+the fictional volunteers with that status; a volunteer who books a break shows as Away from its first day
+and Active again on the return date; and moving the demo date past 21 days with no login shows them as
+Lapsed. It must respect: status changes only by the volunteer, by Support or by the 21-day rule, with no
+other judgement of individuals; breaks up to 3 months, starting within the next 6 months; the stepping
+back reason is optional and seen only by Support; it doesn't replace the roster Sheet (integration
+simulated on screen).
+Traces to: outcome e; Loom 55 to 80s; Kevin's 17 Nov answers; out-of-scope list.
+
+Story E. The right email at the right moment, Draft (Claude):
+For volunteers at the moments the brief names (joining, meetings, missing one, a break, stepping back,
+lapsing), the objective is to hear something friendly and useful without anyone writing it by hand,
+through emails the Hub sends. This enables volunteers to come back and Support to stop chasing. We will
+know it is successful when each trigger puts one preview (to, subject, body, date) in the Outbox: a
+welcome after sign-up; agendas and reminders for meetings; one encouraging reminder to an Active
+volunteer who didn't click Join on that week's Weekly Volunteer Meeting, and none to anyone Away,
+Stepped back or Lapsed; a notice to Support plus a thank-you and "always welcome back" message when
+someone takes a break or steps back; an "always welcome" message when someone lapses. It must respect:
+no real email is ever sent; warm tone, never guilt-tripping.
+Traces to: brief Phase 1 email; DoD 3; Kevin's 17 Nov answers on reminders and tone.
+
+Superseded 19 Nov (earlier break-only slice drafts):
+
+~~Story 1, Draft (Claude):~~
+~~For a volunteer who needs time off, the objective is to let TJH know I'm away through booking a break~~
+~~in the hub. This enables my working group to plan without me. We will know it is successful when Who's~~
+~~who shows me as away from the first day of the break and active again on my return date. It must respect:~~
+~~breaks of up to 3 months starting within the next 6 months (Trav's existing rule); only I can set my own~~
+~~status; fictional data in the demo.~~
+
+~~Story 2, Draft (Claude):~~
+~~For a volunteer who wants to stop volunteering, the objective is to step back cleanly through a~~
+~~"stepping back" option with an optional reason. This enables the coordinator to update the roster and~~
+~~thank them. We will know it is successful when Who's who shows "Stepped back" and the coordinator sees a~~
+~~notice. It must respect: the reason is optional and seen only by coordinators; no guilt-trip wording;~~
+~~on-screen notice only in the demo, no real email.~~
+
+~~Story 3, Draft (Claude):~~
+~~For the volunteer coordinator planning the week, the objective is to see who is available through a~~
+~~status filter on Who's who. This enables work to go to people who are around. We will know it is~~
+~~successful when filtering by "Away" shows exactly the volunteers with a break covering today. It must~~
+~~respect: it does not replace the Google Sheet roster or ClickUp; no status is inferred from activity.~~
 
 ## 4. AI-BDD: build it (evening 3, 45 minutes, then hand over)
 
