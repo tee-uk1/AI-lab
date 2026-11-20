@@ -15,8 +15,20 @@
 > - **Assumptions in prompt 2 (not yet agreed by either of us):** opening the Hub as a persona counts as a
 >   login; agenda and reminder emails go to Active volunteers only; Priya's persona is in Asia/Kolkata;
 >   the Support list shows each volunteer's last login date.
-> - **Next (20 Nov):** Trav checks Lovable's build against the "Check these work" list at the end of
->   prompt 2 and Lovable's own assumptions list, and records the result here. Then section 4 (AI-BDD).
+> - **Prompt 2 result (Lovable's own report, 20 Nov):** works: Join is 1 click from Home; meeting times
+>   show in each persona's time zone (Sam 18:00 London, Priya 23:30 Kolkata); agenda and reminder previews
+>   appear the day before; Priya doesn't lapse during or straight after a break; Tom lapses; the Support
+>   list shows last login. Likely bug: a break starting 20 Nov showed Away only from 21 Nov. Not tested:
+>   Lapsed coming back on login, no missed-meeting reminder for Away volunteers, light and dark mode.
+>   Lovable says the first two "already worked", but prompt 1 didn't ask for either.
+> - **New rule from Lovable (Kevin, OK?):** setting yourself Active during a break cancels the rest of it.
+>   Its other assumptions match our decisions.
+>
+> **Kevin, your turn (21 Nov):** pull the branch, then open
+> [Lovable prompt 3](../prompts/2026-11-21-lovable-prompt-3.md). It fixes the Away bug, makes Lovable
+> actually test the three untested items, and shows email times in each recipient's time zone. Click
+> through items 1 to 4 yourself first if you like, add any changes to Trav's Step 3 decisions at the end,
+> paste it into Lovable, and record what Lovable reports here. Then section 4 (AI-BDD).
 
 Started 17 Nov 2026; drafts added 17 Nov evening. Agile Delivery AI Lab team build, submission closes
 Sun 22 Nov 23:59. Everything marked "Draft (Claude)" is a starting point to argue with, not a decision.
