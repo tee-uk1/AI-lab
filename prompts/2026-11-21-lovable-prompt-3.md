@@ -1,37 +1,20 @@
-# Lovable prompt 3 (for Kevin, 21 Nov 2026)
+# Lovable prompt 3 (for 21 Nov 2026)
 
-Built from: Lovable's reply to prompt 2 (20 Nov), checked against prompt 2's "Check these work" list.
-Kevin: paste everything below the line into Lovable. Before you do, you can click through items 1 to 4
-yourself and drop any that already work. If you disagree with Trav's Step 3 decisions (section 3 of
-docs/vision-workbook.md), add your changes at the end.
+Built from: Lovable's reply to prompt 2 (20 Nov). Trav's first draft (commit aefdf56) had five items. Kevin and
+Trav tested items 1 to 4 by hand on 20 Nov (Away from the first day of a break, Lapsed volunteers coming back,
+no missed-meeting reminder for Away volunteers, light and dark mode) and all passed, so this final version
+keeps only the email time zone fix. The last sentence of item 1 was added by Claude, 20 Nov.
 
 ---
 
-Thanks, prompt 2 mostly works. Please fix or confirm these. For each one, test it by clicking through with
-the Demo date picker and persona switcher, then tell me what you saw. Don't assume it already works.
+Thanks, prompt 2 mostly works. Please fix or confirm the below issue. Test it by clicking through with the
+Demo date picker and persona switcher, then tell me what you saw. Test internally using Outbox feature, do not
+ask to use any external email servers. Don't assume it already works.
 
-1. AWAY FROM THE FIRST DAY OF A BREAK
-When I booked Priya a break from 20 Nov to 18 Dec, she showed as Away from 21 Nov. She should be Away on
-20 Nov, the first day of the break. Fix this, and check that she's still Active again on 18 Dec.
-
-2. LAPSED VOLUNTEERS COMING BACK
-Prompt 1 didn't include this, so please check it. Move the demo date until Tom shows as Lapsed, then switch
-to Tom. He should become Active straight away, and his last login date should update. Fix it if he stays
-Lapsed.
-
-3. NO MISSED-MEETING REMINDER FOR AWAY VOLUNTEERS
-Prompt 1 sent the reminder to anyone who missed, so please check it. Give Priya a break that covers a
-Wednesday, move past that Weekly Volunteer Meeting, and check the Outbox. Active volunteers who didn't click
-Join get one reminder each; Priya, and anyone Stepped back or Lapsed, get none.
-
-4. LIGHT AND DARK MODE
-Check the Home Join button, the time zone labels, the last login column and the new Outbox previews in
-both modes. Fix any text that's hard to read, following the brand contrast rules (white text only on
-Lapis).
-
-5. EMAIL TIMES IN THE RECIPIENT'S TIME ZONE
-Email previews show London time even for Priya. Show meeting times in each email in the recipient's own
-time zone, with the time zone name, the same as Home and the Calendar.
+1. EMAIL TIMES IN THE RECIPIENT'S TIME ZONE
+Email previews show London time even for Priya. Show meeting times in each email in the recipient's own time
+zone, with the time zone name, the same as Home and the Calendar. Check it with Sam (London) and Priya
+(Kolkata) on the agenda, reminder and missed-meeting emails for the next Weekly Volunteer Meeting.
 
 KEEP AS YOU HAVE IT
 - The demo date is midday, so previews show from the day before a 6pm meeting.

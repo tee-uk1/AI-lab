@@ -7,7 +7,10 @@
 
 > **Kevin's answers to Trav's handover (20 Nov, 10:50).** Agreed: Trav's four Step 3 decisions; Lovable's
 > rule that setting yourself Active during a break cancels the rest of it; all four prompt 2 assumptions.
-> Order: send prompt 3 as written, record the results, then
+> **Manual test (Kevin and Trav, 20 Nov evening):** all four items prompt 2 left untested or buggy PASSED
+> by hand: Away from the first day of a break, a Lapsed volunteer coming back on login, no missed-meeting
+> reminder for Away volunteers, light and dark mode. Prompt 3 cut to the email time zone fix only (21 Nov).
+> Order: send prompt 3, record the results, then
 > [Lovable prompt 4](../prompts/2026-11-20-lovable-prompt-4.md) runs the section 4 scenarios as acceptance
 > tests (pass or fail per scenario). Trav: please review [features/](../features/), starting with `@widened`
 > and the assumptions list in section 4.
