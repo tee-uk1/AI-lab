@@ -418,10 +418,14 @@ questions before answering"; end it with "critique this against the Definition o
 prompt in the shared folder: the chain may be worth submitting alongside the build (the Lab accepts
 prompts and templates).
 
-## 6. Demo shape (reuse from Kevin's HealthConnect build)
+## 6. Demo shape (DRAFT 20 Nov, awaiting Kevin and Trav)
 
-"How it works" in three steps, then "choose your persona" (volunteer, coordinator), fictional data
-throughout. The 1 to 2 minute Loom follows Sam booking a break, then the coordinator's filter.
+Loom: intro to the problem, Stories A to E, then a conclusion on how the Hub solves it (Kevin, 20 Nov).
+Outline, recording checklist and script: [loom-outline-and-script.md](loom-outline-and-script.md).
+
+~~"How it works" in three steps, then "choose your persona" (volunteer, coordinator), fictional data~~
+~~throughout. The 1 to 2 minute Loom follows Sam booking a break, then the coordinator's filter.~~
+(Superseded 20 Nov: that was the break-only slice demo.)
 
 ## 7. Saved for the TJH pitch (after the Lab)
 
