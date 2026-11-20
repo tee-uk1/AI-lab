@@ -2,8 +2,15 @@
 
 > **Being rewritten (17 Nov).** Scope changed from a break-only slice to an MVP of the whole hub, built
 > to the [Volunteer Hub brief](volunteer-hub-brief.md). Steps 1 and 2 are AGREED
-> (Kevin and Trav, 17 Nov, 20:52). Section 3 redrafted 19 Nov (Kevin agreed; Trav reviewed with four changes, awaiting Kevin).
-> Section 4 still shows the earlier slice drafts and is next.
+> (Kevin and Trav, 17 Nov, 20:52). Section 3 AGREED (Kevin 19 Nov; Trav's four changes agreed by Kevin 20 Nov).
+> Section 4 drafted 20 Nov as five .feature files in [features/](../features/), awaiting Trav.
+
+> **Kevin's answers to Trav's handover (20 Nov, 10:50).** Agreed: Trav's four Step 3 decisions; Lovable's
+> rule that setting yourself Active during a break cancels the rest of it; all four prompt 2 assumptions.
+> Order: send prompt 3 as written, record the results, then
+> [Lovable prompt 4](../prompts/2026-11-20-lovable-prompt-4.md) runs the section 4 scenarios as acceptance
+> tests (pass or fail per scenario). Trav: please review [features/](../features/), starting with `@widened`
+> and the assumptions list in section 4.
 
 > **Handover for Kevin (Trav, 19 Nov evening).**
 > - **Step 3 review:** Trav made four decisions, listed under "Decisions from Trav's review" in section 3.
@@ -199,7 +206,7 @@ demo); the real coordinator already knows about the build and is OK with it.
 | Working Group leads | Keep informed | Who can help; group requests |
 | Volunteers | Keep informed | Getting started fast; being welcomed back |
 
-## 3. Objective Stories: shape it (DRAFT 19 Nov, Kevin agreed; Trav reviewed, changes awaiting Kevin)
+## 3. Objective Stories: shape it (AGREED: Kevin 19 Nov, Trav's review 19 Nov, Kevin agreed Trav's changes 20 Nov)
 
 Template (Shalloway): For <stakeholder> in <situation>, the objective is to <achieve end> through
 <capability or action>. This enables <subsequent outcome>. We will know it is successful when <success
@@ -220,7 +227,7 @@ Decisions behind these stories (Kevin, 19 Nov):
 - Stepping back: reason optional, seen only by Support.
 - Lovable prompt 1 sends the reminder to anyone who misses; fix that in prompt 2, leave prompt 1 as is.
 
-Decisions from Trav's review (Trav, 19 Nov; awaiting Kevin):
+Decisions from Trav's review (Trav, 19 Nov; agreed by Kevin, 20 Nov):
 - The 21-day no-login clock pauses while a volunteer is Away; it starts again from their return date.
 - A Lapsed volunteer becomes Active again automatically when they next log in to the Hub.
 - Agreed with Kevin: Lapsed means 21 days with no Hub login (not missed meetings, which the reminder covers).
@@ -306,12 +313,42 @@ Superseded 19 Nov (earlier break-only slice drafts):
 ~~successful when filtering by "Away" shows exactly the volunteers with a break covering today. It must~~
 ~~respect: it does not replace the Google Sheet roster or ClickUp; no status is inferred from activity.~~
 
-## 4. AI-BDD: build it (evening 3, 45 minutes, then hand over)
+## 4. AI-BDD: build it (DRAFT 20 Nov, awaiting Trav)
 
-Discovery is sections 1 to 3. Formulation is below: each story's success criteria as Given / When / Then.
-Draft (Claude), all names fictional. The demo needs a way to set "today", so the dates can be shown.
+Discovery is sections 1 to 3. Formulation: each story's success criteria as Given / When / Then, one file
+per story in [features/](../features/), 41 scenarios. Draft (Claude), fictional names, demo date fixed per
+scenario. The "widen it with AI" pass below was done in the same draft: those scenarios are tagged
+`@widened`. Automation: [Lovable prompt 4](../prompts/2026-11-20-lovable-prompt-4.md) asks Lovable to run
+every scenario and report pass or fail, which is Definition of Done 1.
 
-    Feature: Volunteer availability status
+| Story | File | Scenarios |
+|---|---|---|
+| A. Sign up and agree | [a-sign-up-and-agree.feature](../features/a-sign-up-and-agree.feature) | 4 |
+| B. Find and join the first meeting | [b-find-and-join-first-meeting.feature](../features/b-find-and-join-first-meeting.feature) | 5 |
+| C. Attendance on Join | [c-attendance-on-join.feature](../features/c-attendance-on-join.feature) | 4 |
+| D. Status | [d-volunteer-status.feature](../features/d-volunteer-status.feature) | 17 |
+| E. Emails in the Outbox | [e-emails-in-outbox.feature](../features/e-emails-in-outbox.feature) | 11 |
+
+Rules the scenarios had to assume (not decided by Kevin or Trav; agree or change):
+1. Lapsed means more than 21 full days with no login: last login 20 Nov, still Active on 11 Dec, Lapsed on
+   12 Dec (matches prompt 2's "22 days past last login" check).
+2. A break of exactly 3 months is allowed (20 Nov to 20 Feb); one day more is refused.
+3. A break starting on 21 May 2027 is refused from a demo date of 20 Nov 2026 (more than 6 months ahead).
+4. Clicking Join twice counts as one attendance; joining a working group meeting doesn't count for the
+   Weekly Volunteer Meeting.
+5. The missed-meeting reminder is in the Outbox by midday the day after the meeting.
+6. The break and stepping back emails go when the volunteer books or chooses, not when the break starts.
+7. The lapse message goes once per lapse.
+8. Sign-up needs both name and email, and the policy text is labelled as a placeholder.
+9. Tom is a volunteer Lovable seeded (not in prompt 1); scenarios use him for lapsing.
+10. Missing a meeting never changes status (follows from the agreed three routes, listed to be explicit).
+
+Not covered by a scenario: Phase 2 and 3 breadth screens (no stories, slider at 2); light and dark mode
+and phone layout (prompt 3 item 4 and DoD 4: check by eye); email tone is `@manual`.
+
+Superseded 20 Nov (earlier break-only slice scenarios, 17 Nov):
+
+    Feature: Volunteer availability status (SUPERSEDED, do not build)
 
       Background:
         Given the demo date is 18 Nov 2026
@@ -352,7 +389,7 @@ Draft (Claude), all names fictional. The demo needs a way to set "today", so the
         When I open Priya's profile
         Then I see no way to change Priya's status
 
-Widen it with AI (RCICO, AgileMania). Draft (Claude):
+Widen it with AI (RCICO, AgileMania). Used for the 20 Nov draft (Claude acting as the tester); kept for reference:
 - Role: act as the test member of a Three Amigos session.
 - Context: TJH Volunteer Hub, a volunteer non-profit's internal site; paste sections 3 and 4.
 - Instruction: add scenarios for boundary values, negative paths and each persona (volunteer, working
