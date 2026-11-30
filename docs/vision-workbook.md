@@ -427,9 +427,15 @@ Outline, recording checklist and script: [loom-outline-and-script.md](loom-outli
 ~~throughout. The 1 to 2 minute Loom follows Sam booking a break, then the coordinator's filter.~~
 (Superseded 20 Nov: that was the break-only slice demo.)
 
-### Submitted: "What does it do?" (as entered on the Lab submit form, recorded 30 Nov)
+### Submitted Sun 22 Nov 2026 (confirmation email 18:22 GMT, to Travers Gardner and Kevin North)
 
-984 characters (form limit 1,000). Kevin and Trav's text, trimmed from 1,192 on 22 Nov.
+- Link: [tjh-volunteer-hub.lovable.app](https://tjh-volunteer-hub.lovable.app)
+- Walkthrough video: [youtu.be/iupsT_1CGos](https://youtu.be/iupsT_1CGos)
+- Challenge focus: Stakeholder updates and reporting
+- Tools used: Lovable, Claude Code
+- Judging 23 to 29 Nov; results at the closing session, Mon 30 Nov 18:00 GMT (Teams).
+
+"What does it do?", as submitted: 984 characters (form limit 1,000), trimmed from 1,192 on 22 Nov.
 
 > Getting started as a volunteer at The Job Hackers is overwhelming. Everything exists, but it's scattered
 > across ClickUp, Slack, Drive and a spreadsheet, and attendance is tracked by hand. The Volunteer Hub is a
