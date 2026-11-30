@@ -427,6 +427,21 @@ Outline, recording checklist and script: [loom-outline-and-script.md](loom-outli
 ~~throughout. The 1 to 2 minute Loom follows Sam booking a break, then the coordinator's filter.~~
 (Superseded 20 Nov: that was the break-only slice demo.)
 
+### Submitted: "What does it do?" (as entered on the Lab submit form, recorded 30 Nov)
+
+984 characters (form limit 1,000). Kevin and Trav's text, trimmed from 1,192 on 22 Nov.
+
+> Getting started as a volunteer at The Job Hackers is overwhelming. Everything exists, but it's scattered
+> across ClickUp, Slack, Drive and a spreadsheet, and attendance is tracked by hand. The Volunteer Hub is a
+> prototype that gives volunteers one place to start. New volunteers agree to the policies as part of
+> signing up, then land on one home page with the Start Here guide, a Launchpad of links to the team's
+> tools, and the next Weekly Volunteer Meeting one click away in their own local time. Clicking Join opens
+> the meeting and records attendance, so nobody types it in. The volunteer coordinator (Support) sees
+> everyone's status at a glance: volunteers mark themselves Away or Stepped back, and anyone with no login
+> for 21 days shows as Lapsed. Routine emails are drafted into an Outbox: the agenda and a reminder before
+> each meeting, a nudge after a missed one, and an "always welcome" note for lapsed volunteers. It links to
+> ClickUp, Slack and Drive instead of replacing them.
+
 ## 7. Saved for the TJH pitch (after the Lab)
 
 - Press release / Cover Story, dated a few months after TJH adopts it.
